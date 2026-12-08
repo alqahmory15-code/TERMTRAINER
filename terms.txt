@@ -1,0 +1,32 @@
+# TermTrainer term bank:  term | definition
+# One term per line. Edit this file to add your own terms.
+Hard Disk Drive (HDD) | a magnetic storage device that keeps data on spinning disks called platters
+Solid State Drive (SSD) | a storage device with no moving parts that keeps data in flash memory chips
+RAM | volatile main memory that holds the programs and the data while the computer is running
+ROM | read only memory that keeps its contents after the power is switched off
+Cache memory | a small very fast memory between the CPU and RAM that keeps recently used data
+Volatile memory | memory that loses its contents when the power is switched off
+Secondary storage | storage that keeps data permanently such as a hard disk or a USB flash drive
+Sector | the smallest addressable unit on a hard disk track
+File system | the method the operating system uses to organise name and find files on a storage device
+Backup | a copy of data kept on another device so it can be restored if the original is lost
+Protocol | a set of rules that two devices follow to exchange data
+IP address | a unique number given to a device on a network so data can be sent to it
+LAN | a network that covers a small area such as one building or one campus
+WAN | a network that covers a large area and connects networks in different places
+Router | a device that forwards data packets between different networks
+Switch | a device that connects the devices of one LAN and sends a frame only to the port of the destination
+Bandwidth | the maximum amount of data a connection can carry in a given time
+Packet | a small unit of data sent over a network with a header and a payload
+DNS | the system that translates a domain name into an IP address
+Topology | the physical or logical arrangement of the devices in a network
+Variable | a named place in memory that holds a value which can change while the program runs
+Constant | a named value that cannot change while the program runs
+Loop | a control structure that repeats a block of code while a condition is true
+Function | a named block of code that does one job and can be called many times
+Array | a collection of elements of the same type stored one after another in memory
+Compiler | a program that translates source code into machine code before the program runs
+Syntax error | a mistake in the grammar of the code that stops the program from compiling
+Runtime error | a mistake that only appears while the program is running
+Algorithm | a finite step by step method for solving a problem
+Debugging | the process of finding and fixing errors in a program
